@@ -1,0 +1,129 @@
+{
+  "products": [
+    {
+      "id": "prod_saas_kit",
+      "slug": "hpc-saas-starter-kit",
+      "title": "HPC Next.js SaaS Starter Kit",
+      "category": "Dev Tools",
+      "priceCents": 4900,
+      "badge": "Bestseller",
+      "fileName": "hpc-saas-starter-v2.txt",
+      "fileSize": "18.4 MB",
+      "description": "Production-ready Next.js App Router boilerplate with auth scaffolding, dashboard layouts, and clean API patterns.",
+      "features": [
+        "TypeScript + Tailwind CSS",
+        "Dashboard & Settings UI",
+        "API Route Patterns",
+        "Lifetime Updates"
+      ]
+    },
+    {
+      "id": "prod_ui_system",
+      "slug": "obsidian-ui-design-system",
+      "title": "Obsidian Dark UI Kit",
+      "category": "UI Kits",
+      "priceCents": 2900,
+      "badge": "New",
+      "fileName": "obsidian-ui-kit.txt",
+      "fileSize": "42.1 MB",
+      "description": "120+ minimal, high-contrast components for e-commerce stores, creator dashboards, and landing pages.",
+      "features": [
+        "120+ Components",
+        "Responsive Grids",
+        "Dark & Light Tokens",
+        "Commercial License"
+      ]
+    },
+    {
+      "id": "prod_backend_guide",
+      "slug": "backend-architecture-playbook",
+      "title": "Backend Architecture Playbook (eBook)",
+      "category": "E-Books",
+      "priceCents": 1900,
+      "fileName": "backend-architecture-playbook.txt",
+      "fileSize": "6.8 MB",
+      "description": "A practical guide to database indexing, idempotent webhooks, caching, and scaling APIs without over-engineering.",
+      "features": [
+        "180 Illustrated Pages",
+        "Real SQL & TS Examples",
+        "Checklist PDF Included",
+        "Instant Download"
+      ]
+    },
+    {
+      "id": "prod_notion_os",
+      "slug": "digital-creator-os-template",
+      "title": "Digital Creator Business OS",
+      "category": "Templates",
+      "priceCents": 1500,
+      "fileName": "creator-business-os.txt",
+      "fileSize": "2.3 MB",
+      "description": "All-in-one workspace to plan product launches, track revenue goals, and manage customer feedback.",
+      "features": [
+        "Launch Tracker",
+        "Revenue Calculator",
+        "Content Calendar",
+        "Quick-Start Video Guide"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-0B53AB8F",
+      "customerName": "Praise Henry",
+      "customerEmail": "hpceze@gmail.com",
+      "paymentMethod": "MOCK_CARD",
+      "reference": "HPC-1797806930426",
+      "status": "PAID",
+      "totalCents": 9800,
+      "items": [
+        {
+          "productId": "prod_saas_kit",
+          "title": "HPC Next.js SaaS Starter Kit",
+          "unitPriceCents": 4900,
+          "quantity": 2,
+          "fileName": "hpc-saas-starter-v2.txt"
+        }
+      ],
+      "createdAt": "2026-12-20T22:48:50.426Z"
+    },
+    {
+      "id": "ORD-4DEEE452",
+      "customerName": "Praise Henry",
+      "customerEmail": "codedhpc@gmail.com",
+      "paymentMethod": "MOCK_CARD",
+      "reference": "HPC-1797806483500",
+      "status": "PAID",
+      "totalCents": 4900,
+      "items": [
+        {
+          "productId": "prod_saas_kit",
+          "title": "HPC Next.js SaaS Starter Kit",
+          "unitPriceCents": 4900,
+          "quantity": 1,
+          "fileName": "hpc-saas-starter-v2.txt"
+        }
+      ],
+      "createdAt": "2026-12-20T22:41:23.500Z"
+    },
+    {
+      "id": "ORD-FFE473EA",
+      "customerName": "Praise Henry",
+      "customerEmail": "codedhpc@gmail.com",
+      "paymentMethod": "MOCK_CARD",
+      "reference": "HPC-1797806475501",
+      "status": "FAILED",
+      "totalCents": 4900,
+      "items": [
+        {
+          "productId": "prod_saas_kit",
+          "title": "HPC Next.js SaaS Starter Kit",
+          "unitPriceCents": 4900,
+          "quantity": 1,
+          "fileName": "hpc-saas-starter-v2.txt"
+        }
+      ],
+      "createdAt": "2026-12-20T22:41:15.501Z"
+    }
+  ]
+}
