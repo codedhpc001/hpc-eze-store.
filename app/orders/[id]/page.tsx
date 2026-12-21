@@ -1,16 +1,18 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import { useParams } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle2, Download, XCircle } from 'lucide-react';
 import type { Order } from '@/lib/types';
 
+export const dynamic = 'force-dynamic';
+
 function formatPrice(cents: number): string {
   return `$${(cents / 100).toFixed(2)}`;
 }
 
-export default function OrderPage() {
+function OrderDetails() {
   const params = useParams<{ id: string }>();
   const orderId = params?.id || '';
   const [order, setOrder] = useState<Order | null>(null);
@@ -117,5 +119,13 @@ export default function OrderPage() {
         )}
       </div>
     </div>
+  );
+}
+
+export default function OrderPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-zinc-950 p-8 text-zinc-100">Loading order...</div>}>
+      <OrderDetails />
+    </Suspense>
   );
 }
